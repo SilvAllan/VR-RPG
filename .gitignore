@@ -1,0 +1,29 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Obj]/
+/[Build]/
+/[Builds]/
+/[Logs]/
+/[MemoryCaptures]/
+/userprefs/
+
+# Arquivos de solução do Visual Studio/Rider
+/*.sln
+/*.csproj
+/*.unityproj
+/*.suo
+/*.user
+/*.userprefs
+/*.pidb
+/*.ipch
+/*.dgsl
+/*.VC.db
+/*.VC.opendb
+
+# Assets da Asset Store (Opcional)
+# Se você quiser que o Git ignore assets pesados que podem ser baixados novamente:
+# /[Aa]ssets/AssetStorePackages/
+
+# Meta XR & Simulator specific
+.pcs/
+OVRRegistration.dat
